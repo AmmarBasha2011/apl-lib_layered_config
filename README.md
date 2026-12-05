@@ -1,0 +1,300 @@
+# مكتبة lib_layered_config للغة APL
+
+مكتبة lib_layered_config للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lib_layered_config`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل lib_layered_config
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد lib_layered_config
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `lib_layered_config`، فلازم تكون متسطبة:
+
+```
+pip install lib_layered_config
+```
+
+## الكلمات اللي بتضيفها
+
+**270 عنصراً عربياً** (الدوال: 182، الثوابت: 88).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_اوتبوت_فورمات` | `lib_layered_config.application.ports.OutputFormat` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_دوت_ينف_حمّل` | `lib_layered_config.application.ports.DotEnvLoad` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_دوت_ينف_لودير` | `lib_layered_config.application.ports.DotEnvLoader` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_دوت_ينف_لودير_حمّل` | `lib_layered_config.application.ports.DotEnvLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_مسار_ريسولفير` | `lib_layered_config.application.ports.PathResolver` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_مسار_ريسولفير_اب` | `lib_layered_config.application.ports.PathResolver.app` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_مسار_ريسولفير_دوتينف` | `lib_layered_config.application.ports.PathResolver.dotenv` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_مسار_ريسولفير_هوست` | `lib_layered_config.application.ports.PathResolver.host` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_مسار_ريسولفير_وسير` | `lib_layered_config.application.ports.PathResolver.user` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_ملف_لودير` | `lib_layered_config.application.ports.FileLoader` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_ملف_لودير_حمّل` | `lib_layered_config.application.ports.FileLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_ينف_لودير` | `lib_layered_config.application.ports.EnvLoader` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_ينف_لودير_حمّل` | `lib_layered_config.application.ports.EnvLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_قيمة_كيند` | `lib_layered_config.application.merge.ValueKind` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_لير_سنابشوت` | `lib_layered_config.application.merge.LayerSnapshot` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_لير_سنابشوت_من` | `lib_layered_config.application.merge.LayerSnapshot.of` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_ميرج_ليرس` | `lib_layered_config.application.merge.merge_layers` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_ميرج_نتيجة` | `lib_layered_config.application.merge.MergeResult` | دالة |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_نيستينج_تو_ديب` | `lib_layered_config.application.merge.nesting_too_deep` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_دوتينف_افتراضي_افتراضي_دوت_ينف_لودير` | `lib_layered_config.adapters.dotenv.default.DefaultDotEnvLoader` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_دوتينف_افتراضي_افتراضي_دوت_ينف_لودير_حمّل` | `lib_layered_config.adapters.dotenv.default.DefaultDotEnvLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_تومل_نص_تومل_قيمة` | `lib_layered_config.adapters.display.toml_text.toml_value` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_تومل_نص_تومل_مسار` | `lib_layered_config.adapters.display.toml_text.toml_path` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_تومل_نص_تومل_مفتاح` | `lib_layered_config.adapters.display.toml_text.toml_key` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_تومل_نص_هل_اري` | `lib_layered_config.adapters.display.toml_text.is_array` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_تومل_نص_هل_تابل` | `lib_layered_config.adapters.display.toml_text.is_table` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_ريتش_ديسبلي_إعداد` | `lib_layered_config.adapters.display.rich.display_config` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير_اب` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver.app` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير_دوتينف` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver.dotenv` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير_ديستيناتيون_فور` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver.destination_for` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير_ريكوير_هوست_ملف_اسم` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver.require_host_file_name` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير_هوست` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver.host` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_مسار_ريسولفير_وسير` | `lib_layered_config.adapters.path_resolvers.default.DefaultPathResolver.user` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_JSON_ملف_لودير` | `lib_layered_config.adapters.file_loaders.structured.JSONFileLoader` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_JSON_ملف_لودير_حمّل` | `lib_layered_config.adapters.file_loaders.structured.JSONFileLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_TOML_ملف_لودير` | `lib_layered_config.adapters.file_loaders.structured.TOMLFileLoader` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_TOML_ملف_لودير_حمّل` | `lib_layered_config.adapters.file_loaders.structured.TOMLFileLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_YAML_ملف_لودير` | `lib_layered_config.adapters.file_loaders.structured.YAMLFileLoader` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_YAML_ملف_لودير_حمّل` | `lib_layered_config.adapters.file_loaders.structured.YAMLFileLoader.load` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_أساس_ملف_لودير` | `lib_layered_config.adapters.file_loaders.structured.BaseFileLoader` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_اقرأ_كابيد_بايتات` | `lib_layered_config.adapters.file_loaders.structured.read_capped_bytes` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ديريكتوري_نوت_إعداد_ملف` | `lib_layered_config.adapters.file_loaders.structured.directory_not_config_file` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ريفوس_يامل_الياس_بلوب` | `lib_layered_config.adapters.file_loaders.structured.refuse_yaml_alias_blowup` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_سبيسيال_ملف_نوت_إعداد_ملف` | `lib_layered_config.adapters.file_loaders.structured.special_file_not_config_file` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ملف_فورمات` | `lib_layered_config.adapters.file_loaders.structured.FileFormat` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ونسوبورتيد_إعداد_فورمات` | `lib_layered_config.adapters.file_loaders.structured.unsupported_config_format` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ينسور_ويثين_حجم_كاب` | `lib_layered_config.adapters.file_loaders.structured.ensure_within_size_cap` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ينف_افتراضي_افتراضي_ينف_بريفيكس` | `lib_layered_config.adapters.env.default.default_env_prefix` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ينف_افتراضي_افتراضي_ينف_لودير` | `lib_layered_config.adapters.env.default.DefaultEnvLoader` | دالة |
+| `ليب_ليريد_إعداد_ادابتيرس_ينف_افتراضي_افتراضي_ينف_لودير_حمّل` | `lib_layered_config.adapters.env.default.DefaultEnvLoader.load` | دالة |
+| `ليب_ليريد_إعداد_جينيرات_جينيرات_يكسامبليس` | `lib_layered_config.generate.generate_examples` | دالة |
+| `ليب_ليريد_إعداد_جينيرات_جينيرات_يكسامبليس_ريبورت` | `lib_layered_config.generate.generate_examples_report` | دالة |
+| `ليب_ليريد_إعداد_جينيرات_جينيراتيد_قبل_فيلور` | `lib_layered_config.generate.generated_before_failure` | دالة |
+| `ليب_ليريد_إعداد_جينيرات_يكسامبل_بلان` | `lib_layered_config.generate.ExamplePlan` | دالة |
+| `ليب_ليريد_إعداد_جينيرات_يكسامبل_سبيك` | `lib_layered_config.generate.ExampleSpec` | دالة |
+| `ليب_ليريد_إعداد_جينيرات_يكسامبليس_ريبورت` | `lib_layered_config.generate.ExamplesReport` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد` | `lib_layered_config.domain.config.Config` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد_إلى_جسون` | `lib_layered_config.domain.config.Config.to_json` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد_اس_قاموس` | `lib_layered_config.domain.config.Config.as_dict` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد_جلب` | `lib_layered_config.domain.config.Config.get` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد_جلب_ريداكتيد` | `lib_layered_config.domain.config.Config.get_redacted` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد_وريجين` | `lib_layered_config.domain.config.Config.origin` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_إعداد_ويث_وفيريديس` | `lib_layered_config.domain.config.Config.with_overrides` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_ادوبت_ميرجيد` | `lib_layered_config.domain.config.adopt_merged` | دالة |
+| `ليب_ليريد_إعداد_دومين_إعداد_ساورك_معلومات` | `lib_layered_config.domain.config.SourceInfo` | دالة |
+| `ليب_ليريد_إعداد_دومين_برينتابل_يسكاب_كونترولس` | `lib_layered_config.domain.printable.escape_controls` | دالة |
+| `ليب_ليريد_إعداد_دومين_بيرميسيونس_افتراضي_لير_موديس` | `lib_layered_config.domain.permissions.DefaultLayerModes` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_جسون_حمّل_خطأ` | `lib_layered_config.domain.json_codec.JsonLoadError` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_جسون_كوديك` | `lib_layered_config.domain.json_codec.JsonCodec` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_جسون_كوديك_دومبس` | `lib_layered_config.domain.json_codec.JsonCodec.dumps` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_جسون_كوديك_لودس` | `lib_layered_config.domain.json_codec.JsonCodec.loads` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_دوبليكات_مفاتيح` | `lib_layered_config.domain.json_codec.duplicate_keys` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_دومبس` | `lib_layered_config.domain.json_codec.dumps` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_ستدليب_كوديك` | `lib_layered_config.domain.json_codec.StdlibCodec` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_ستدليب_كوديك_دومبس` | `lib_layered_config.domain.json_codec.StdlibCodec.dumps` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_ستدليب_كوديك_لودس` | `lib_layered_config.domain.json_codec.StdlibCodec.loads` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_سيليكت_كوديك` | `lib_layered_config.domain.json_codec.select_codec` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_لودس` | `lib_layered_config.domain.json_codec.loads` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_نيستينج_ديبث` | `lib_layered_config.domain.json_codec.nesting_depth` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_ورجسون_كوديك` | `lib_layered_config.domain.json_codec.OrjsonCodec` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_ورجسون_كوديك_دومبس` | `lib_layered_config.domain.json_codec.OrjsonCodec.dumps` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_ورجسون_كوديك_لودس` | `lib_layered_config.domain.json_codec.OrjsonCodec.loads` | دالة |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_يسكاب_لون_سوروجاتيس` | `lib_layered_config.domain.json_codec.escape_lone_surrogates` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_أسقط_اب_اند_هوست_موديس` | `lib_layered_config.domain.deploy_permissions.drop_app_and_host_modes` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_اب_اند_هوست_موديس_دروبيد` | `lib_layered_config.domain.deploy_permissions.AppAndHostModesDropped` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_بارس_ديبلوي_بيرميسيونس` | `lib_layered_config.domain.deploy_permissions.parse_deploy_permissions` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_بيرميسيون_بروبليم` | `lib_layered_config.domain.deploy_permissions.PermissionProblem` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_ديبلوي_بيرميسيونس` | `lib_layered_config.domain.deploy_permissions.DeployPermissions` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_ديبلوي_بيرميسيونس_خطأ` | `lib_layered_config.domain.deploy_permissions.DeployPermissionsError` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_ديبلوي_بيرميسيونس_ديفاولتس` | `lib_layered_config.domain.deploy_permissions.DeployPermissions.defaults` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_ديبلوي_بيرميسيونس_فروم_إعداد` | `lib_layered_config.domain.deploy_permissions.deploy_permissions_from_config` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_ديبلوي_بيرميسيونس_فور_لير` | `lib_layered_config.domain.deploy_permissions.DeployPermissions.for_layer` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_لير_موديس` | `lib_layered_config.domain.deploy_permissions.LayerModes` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_بارس_نمط_نص` | `lib_layered_config.domain.deploy_mode.parse_mode_text` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_بريف_ريبر` | `lib_layered_config.domain.deploy_mode.brief_repr` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_ديبلوي_نمط` | `lib_layered_config.domain.deploy_mode.DeployMode` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_ديبلوي_نمط_خطأ` | `lib_layered_config.domain.deploy_mode.DeployModeError` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_ديبلوي_نمط_فروم_إعداد_قيمة` | `lib_layered_config.domain.deploy_mode.DeployMode.from_config_value` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_ديبلوي_نمط_فروم_نص` | `lib_layered_config.domain.deploy_mode.DeployMode.from_text` | دالة |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_نمط_كيند` | `lib_layered_config.domain.deploy_mode.ModeKind` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_ريداكت_قيمة_عند` | `lib_layered_config.domain.redaction.redact_value_at` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_ريداكت_مابينج` | `lib_layered_config.domain.redaction.redact_mapping` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_نوت_سينسيتيف_مفاتيح` | `lib_layered_config.domain.redaction.NotSensitiveKeys` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_نوت_سينسيتيف_مفاتيح_كوفيرس` | `lib_layered_config.domain.redaction.NotSensitiveKeys.covers` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_نوت_سينسيتيف_مفاتيح_من` | `lib_layered_config.domain.redaction.NotSensitiveKeys.of` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_هل_سينسيتيف` | `lib_layered_config.domain.redaction.is_sensitive` | دالة |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_هل_سينسيتيف_عند` | `lib_layered_config.domain.redaction.is_sensitive_at` | دالة |
+| `ليب_ليريد_إعداد_دومين_ساورك_بوسيتيون_ساورك_بوسيتيون` | `lib_layered_config.domain.source_position.SourcePosition` | دالة |
+| `ليب_ليريد_إعداد_دومين_نول_ليتيرال_سيتل_نول_ليتيرال` | `lib_layered_config.domain.null_literal.settle_null_literal` | دالة |
+| `ليب_ليريد_إعداد_دومين_نول_ليتيرال_نول_ليتيرال` | `lib_layered_config.domain.null_literal.NullLiteral` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_بلاتفورم_فاميلي` | `lib_layered_config.domain.identifiers.PlatformFamily` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_بلاتفورم_فاميلي_2` | `lib_layered_config.domain.identifiers.platform_family` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_ديبلوي_لير` | `lib_layered_config.domain.identifiers.deploy_layer` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_بروفيل` | `lib_layered_config.domain.identifiers.validate_profile` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_بروفيل_اسم` | `lib_layered_config.domain.identifiers.validate_profile_name` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_سلوج` | `lib_layered_config.domain.identifiers.validate_slug` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_فيندور_اب` | `lib_layered_config.domain.identifiers.validate_vendor_app` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_مسار_سيجمينت` | `lib_layered_config.domain.identifiers.validate_path_segment` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_هوستنام` | `lib_layered_config.domain.identifiers.validate_hostname` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_فاليدات_يدينتيفير` | `lib_layered_config.domain.identifiers.validate_identifier` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير` | `lib_layered_config.domain.identifiers.Layer` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_هل_فاليد_بروفيل_اسم` | `lib_layered_config.domain.identifiers.is_valid_profile_name` | دالة |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_يكسامبل_بلاتفورم` | `lib_layered_config.domain.identifiers.ExamplePlatform` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_إعداد_خطأ` | `lib_layered_config.domain.errors.ConfigError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_جينيرات_ديستيناتيون_خطأ` | `lib_layered_config.domain.errors.GenerateDestinationError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_ديبلوي_ديستيناتيون_خطأ` | `lib_layered_config.domain.errors.DeployDestinationError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_فاليداتيون_خطأ` | `lib_layered_config.domain.errors.ValidationError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_لير_روت_نوت_ابسولوت_خطأ` | `lib_layered_config.domain.errors.LayerRootNotAbsoluteError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_نوت_فاوند_خطأ` | `lib_layered_config.domain.errors.NotFoundError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_هوم_ديريكتوري_ونكنون_خطأ` | `lib_layered_config.domain.errors.HomeDirectoryUnknownError` | دالة |
+| `ليب_ليريد_إعداد_دومين_يرورس_ينفاليد_فورمات_خطأ` | `lib_layered_config.domain.errors.InvalidFormatError` | دالة |
+| `ليب_ليريد_إعداد_ديبلوي_اقرأ_ديبلوي_إعداد` | `lib_layered_config.deploy.read_deploy_config` | دالة |
+| `ليب_ليريد_إعداد_ديبلوي_ديبلوي_إعداد` | `lib_layered_config.deploy.deploy_config` | دالة |
+| `ليب_ليريد_إعداد_ديبلوي_ديبلوي_إعداد_باثس` | `lib_layered_config.deploy.deploy_config_paths` | دالة |
+| `ليب_ليريد_إعداد_ديبلوي_ديبلوي_اكتيون` | `lib_layered_config.deploy.DeployAction` | دالة |
+| `ليب_ليريد_إعداد_ديبلوي_ديبلوي_نتيجة` | `lib_layered_config.deploy.DeployResult` | دالة |
+| `ليب_ليريد_إعداد_ديبلوي_ديبلويد_قبل_فيلور` | `lib_layered_config.deploy.deployed_before_failure` | دالة |
+| `ليب_ليريد_إعداد_كلي_اقرأ_ريجيستير` | `lib_layered_config.cli.read.register` | دالة |
+| `ليب_ليريد_إعداد_كلي_اوتبوت_يميت_جسون` | `lib_layered_config.cli.output.emit_json` | دالة |
+| `ليب_ليريد_إعداد_كلي_اوتبوت_يميت_نص` | `lib_layered_config.cli.output.emit_text` | دالة |
+| `ليب_ليريد_إعداد_كلي_تيبيد_كليك_ارجومينت` | `lib_layered_config.cli.typed_click.argument` | دالة |
+| `ليب_ليريد_إعداد_كلي_تيبيد_كليك_خيار` | `lib_layered_config.cli.typed_click.option` | دالة |
+| `ليب_ليريد_إعداد_كلي_تيبيد_كليك_فيرسيون_خيار` | `lib_layered_config.cli.typed_click.version_option` | دالة |
+| `ليب_ليريد_إعداد_كلي_تيبيد_كليك_كورينت_كونتيكست` | `lib_layered_config.cli.typed_click.current_context` | دالة |
+| `ليب_ليريد_إعداد_كلي_جينيرات_ريجيستير` | `lib_layered_config.cli.generate.register` | دالة |
+| `ليب_ليريد_إعداد_كلي_ديبلوي_ريجيستير` | `lib_layered_config.cli.deploy.register` | دالة |
+| `ليب_ليريد_إعداد_كلي_ستدير_وارنينجس_اتاتش_ستدير_وارنينجس` | `lib_layered_config.cli.stderr_warnings.attach_stderr_warnings` | دالة |
+| `ليب_ليريد_إعداد_كلي_ستدير_وارنينجس_فورمات_وارنينج` | `lib_layered_config.cli.stderr_warnings.format_warning` | دالة |
+| `ليب_ليريد_إعداد_كلي_فيل_ريجيستير` | `lib_layered_config.cli.fail.register` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_اقرأ_كويري` | `lib_layered_config.cli.common.ReadQuery` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_بارس_اوتبوت_فورمات` | `lib_layered_config.cli.common.parse_output_format` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_بويلد_اقرأ_كويري` | `lib_layered_config.cli.common.build_read_query` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_جسون_باثس` | `lib_layered_config.cli.common.json_paths` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_جسون_بيلود` | `lib_layered_config.cli.common.json_payload` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_ديسكريب_ديستريبوتيون` | `lib_layered_config.cli.common.describe_distribution` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_ريسولف_يندينت` | `lib_layered_config.cli.common.resolve_indent` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_ريندير_هومان` | `lib_layered_config.cli.common.render_human` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_سترينجيفي` | `lib_layered_config.cli.common.stringify` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_فيرسيون_نص` | `lib_layered_config.cli.common.version_string` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_نورماليس_بلاتفورم_خيار` | `lib_layered_config.cli.common.normalise_platform_option` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_نورماليس_تارجيتس` | `lib_layered_config.cli.common.normalise_targets` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_نورماليس_يكسامبليس_بلاتفورم_خيار` | `lib_layered_config.cli.common.normalise_examples_platform_option` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_هومان_بيلود` | `lib_layered_config.cli.common.human_payload` | دالة |
+| `ليب_ليريد_إعداد_كلي_كومون_وانتس_جسون` | `lib_layered_config.cli.common.wants_json` | دالة |
+| `ليب_ليريد_إعداد_كلي_معلومات_ريجيستير` | `lib_layered_config.cli.info.register` | دالة |
+| `ليب_ليريد_إعداد_كلي_مين` | `lib_layered_config.cli.main` | دالة |
+| `ليب_ليريد_إعداد_كلي_ينفيلوب_شغّل_ين_ينفيلوب` | `lib_layered_config.cli.envelope.run_in_envelope` | دالة |
+| `ليب_ليريد_إعداد_كلي_ينفيلوب_ينفيلوب_كوماند` | `lib_layered_config.cli.envelope.EnvelopeCommand` | دالة |
+| `ليب_ليريد_إعداد_كلي_ينفيلوب_ينفيلوب_كوماند_بارس_ارجس` | `lib_layered_config.cli.envelope.EnvelopeCommand.parse_args` | دالة |
+| `ليب_ليريد_إعداد_كور_اقرأ_إعداد` | `lib_layered_config.core.read_config` | دالة |
+| `ليب_ليريد_إعداد_كور_اقرأ_إعداد_جسون` | `lib_layered_config.core.read_config_json` | دالة |
+| `ليب_ليريد_إعداد_كور_اقرأ_إعداد_راو` | `lib_layered_config.core.read_config_raw` | دالة |
+| `ليب_ليريد_إعداد_كور_اقرأ_إعداد_فور_ديبلوي` | `lib_layered_config.core.read_config_for_deploy` | دالة |
+| `ليب_ليريد_إعداد_كور_ريفوس_ان_ونوسابل_ديبلوي_ساورك` | `lib_layered_config.core.refuse_an_unusable_deploy_source` | دالة |
+| `ليب_ليريد_إعداد_كور_لير_حمّل_خطأ` | `lib_layered_config.core.LayerLoadError` | دالة |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_بيند_تراك_يد` | `lib_layered_config.observability.bind_trace_id` | دالة |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_جلب_لوجير` | `lib_layered_config.observability.get_logger` | دالة |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_سجل_ديبوج` | `lib_layered_config.observability.log_debug` | دالة |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_سجل_معلومات` | `lib_layered_config.observability.log_info` | دالة |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_سجل_وارن` | `lib_layered_config.observability.log_warn` | دالة |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_ماك_يفينت` | `lib_layered_config.observability.make_event` | دالة |
+| `ليب_ليريد_إعداد_TYPE_تشيكينج` | `lib_layered_config.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_TYPE_تشيكينج` | `lib_layered_config.application.ports.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_اوتبوت_فورمات_HUMAN` | `lib_layered_config.application.ports.OutputFormat.HUMAN` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_بورتس_اوتبوت_فورمات_JSON` | `lib_layered_config.application.ports.OutputFormat.JSON` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_MAX_MERGE_DEPTH` | `lib_layered_config.application.merge.MAX_MERGE_DEPTH` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_TYPE_تشيكينج` | `lib_layered_config.application.merge.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_قيمة_كيند_LIST` | `lib_layered_config.application.merge.ValueKind.LIST` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_قيمة_كيند_سكالار` | `lib_layered_config.application.merge.ValueKind.SCALAR` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_قيمة_كيند_مابينج` | `lib_layered_config.application.merge.ValueKind.MAPPING` | ثابت |
+| `ليب_ليريد_إعداد_ابليكاتيون_ميرج_وفيريد_LAYER` | `lib_layered_config.application.merge.OVERRIDE_LAYER` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_دوتينف_افتراضي_TYPE_تشيكينج` | `lib_layered_config.adapters.dotenv.default.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_دوتينف_افتراضي_UTF8_BOM_CHAR` | `lib_layered_config.adapters.dotenv.default.UTF8_BOM_CHAR` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_دوتينف_افتراضي_دوتينف_LAYER` | `lib_layered_config.adapters.dotenv.default.DOTENV_LAYER` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_ريتش_TYPE_تشيكينج` | `lib_layered_config.adapters.display.rich.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ديسبلي_ريتش_ريداكتيد_بلاسيهولدير` | `lib_layered_config.adapters.display.rich.REDACTED_PLACEHOLDER` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_TYPE_تشيكينج` | `lib_layered_config.adapters.path_resolvers.default.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_مسار_ريسولفيرس_افتراضي_افتراضي_MAX_بروفيل_طول` | `lib_layered_config.adapters.path_resolvers.default.DEFAULT_MAX_PROFILE_LENGTH` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_FILE_LAYER` | `lib_layered_config.adapters.file_loaders.structured.FILE_LAYER` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_JSON_INT_MAX` | `lib_layered_config.adapters.file_loaders.structured.JSON_INT_MAX` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_JSON_INT_MIN` | `lib_layered_config.adapters.file_loaders.structured.JSON_INT_MIN` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_MAX_إعداد_FILE_BYTES` | `lib_layered_config.adapters.file_loaders.structured.MAX_CONFIG_FILE_BYTES` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_TYPE_تشيكينج` | `lib_layered_config.adapters.file_loaders.structured.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_YAML_MAX_يكسبانديد_قيم` | `lib_layered_config.adapters.file_loaders.structured.YAML_MAX_EXPANDED_VALUES` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_إعداد_MAX_DEPTH` | `lib_layered_config.adapters.file_loaders.structured.CONFIG_MAX_DEPTH` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ملف_فورمات_JSON` | `lib_layered_config.adapters.file_loaders.structured.FileFormat.JSON` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ملف_فورمات_TOML` | `lib_layered_config.adapters.file_loaders.structured.FileFormat.TOML` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ملف_لوديرس_ستروكتوريد_ملف_فورمات_YAML` | `lib_layered_config.adapters.file_loaders.structured.FileFormat.YAML` | ثابت |
+| `ليب_ليريد_إعداد_ادابتيرس_ينف_افتراضي_TYPE_تشيكينج` | `lib_layered_config.adapters.env.default.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_افتراضي_APP_DIR_MODE` | `lib_layered_config.DEFAULT_APP_DIR_MODE` | ثابت |
+| `ليب_ليريد_إعداد_افتراضي_APP_FILE_MODE` | `lib_layered_config.DEFAULT_APP_FILE_MODE` | ثابت |
+| `ليب_ليريد_إعداد_افتراضي_MAX_بروفيل_طول` | `lib_layered_config.DEFAULT_MAX_PROFILE_LENGTH` | ثابت |
+| `ليب_ليريد_إعداد_افتراضي_USER_DIR_MODE` | `lib_layered_config.DEFAULT_USER_DIR_MODE` | ثابت |
+| `ليب_ليريد_إعداد_افتراضي_USER_FILE_MODE` | `lib_layered_config.DEFAULT_USER_FILE_MODE` | ثابت |
+| `ليب_ليريد_إعداد_جينيرات_TYPE_تشيكينج` | `lib_layered_config.generate.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_جينيرات_افتراضي_HOST_بلاسيهولدير` | `lib_layered_config.generate.DEFAULT_HOST_PLACEHOLDER` | ثابت |
+| `ليب_ليريد_إعداد_دومين_إعداد_وفيريد_LAYER` | `lib_layered_config.domain.config.OVERRIDE_LAYER` | ثابت |
+| `ليب_ليريد_إعداد_دومين_بيرميسيونس_TYPE_تشيكينج` | `lib_layered_config.domain.permissions.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_دومين_بيرميسيونس_افتراضي_APP_DIR_MODE` | `lib_layered_config.domain.permissions.DEFAULT_APP_DIR_MODE` | ثابت |
+| `ليب_ليريد_إعداد_دومين_بيرميسيونس_افتراضي_APP_FILE_MODE` | `lib_layered_config.domain.permissions.DEFAULT_APP_FILE_MODE` | ثابت |
+| `ليب_ليريد_إعداد_دومين_بيرميسيونس_افتراضي_USER_DIR_MODE` | `lib_layered_config.domain.permissions.DEFAULT_USER_DIR_MODE` | ثابت |
+| `ليب_ليريد_إعداد_دومين_بيرميسيونس_افتراضي_USER_FILE_MODE` | `lib_layered_config.domain.permissions.DEFAULT_USER_FILE_MODE` | ثابت |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_JSON_INT_MAX` | `lib_layered_config.domain.json_codec.JSON_INT_MAX` | ثابت |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_JSON_INT_MIN` | `lib_layered_config.domain.json_codec.JSON_INT_MIN` | ثابت |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_JSON_MAX_DEPTH` | `lib_layered_config.domain.json_codec.JSON_MAX_DEPTH` | ثابت |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_JSON_ينكود_MAX_DEPTH` | `lib_layered_config.domain.json_codec.JSON_ENCODE_MAX_DEPTH` | ثابت |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_TYPE_تشيكينج` | `lib_layered_config.domain.json_codec.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_دومين_جسون_كوديك_إعداد_MAX_DEPTH` | `lib_layered_config.domain.json_codec.CONFIG_MAX_DEPTH` | ثابت |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_سيكتيون_KEY` | `lib_layered_config.domain.deploy_permissions.SECTION_KEY` | ثابت |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_بيرميسيونس_وفيريد_ساورك` | `lib_layered_config.domain.deploy_permissions.OVERRIDE_SOURCE` | ثابت |
+| `ليب_ليريد_إعداد_دومين_ديبلوي_نمط_MAX_MODE` | `lib_layered_config.domain.deploy_mode.MAX_MODE` | ثابت |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_TYPE_تشيكينج` | `lib_layered_config.domain.redaction.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_دومين_ريداكتيون_ريداكتيد_بلاسيهولدير` | `lib_layered_config.domain.redaction.REDACTED_PLACEHOLDER` | ثابت |
+| `ليب_ليريد_إعداد_دومين_نول_ليتيرال_TYPE_تشيكينج` | `lib_layered_config.domain.null_literal.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_TYPE_تشيكينج` | `lib_layered_config.domain.identifiers.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_ابسولوت_MAX_بروفيل_طول` | `lib_layered_config.domain.identifiers.ABSOLUTE_MAX_PROFILE_LENGTH` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_افتراضي_MAX_بروفيل_طول` | `lib_layered_config.domain.identifiers.DEFAULT_MAX_PROFILE_LENGTH` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_بلاتفورم_فاميلي_LINUX` | `lib_layered_config.domain.identifiers.PlatformFamily.LINUX` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_بلاتفورم_فاميلي_MACOS` | `lib_layered_config.domain.identifiers.PlatformFamily.MACOS` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_بلاتفورم_فاميلي_نوافذ` | `lib_layered_config.domain.identifiers.PlatformFamily.WINDOWS` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير_APP` | `lib_layered_config.domain.identifiers.Layer.APP` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير_ENV` | `lib_layered_config.domain.identifiers.Layer.ENV` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير_HOST` | `lib_layered_config.domain.identifiers.Layer.HOST` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير_USER` | `lib_layered_config.domain.identifiers.Layer.USER` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير_دوتينف` | `lib_layered_config.domain.identifiers.Layer.DOTENV` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_لير_ديفاولتس` | `lib_layered_config.domain.identifiers.Layer.DEFAULTS` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_يكسامبل_بلاتفورم_POSIX` | `lib_layered_config.domain.identifiers.ExamplePlatform.POSIX` | ثابت |
+| `ليب_ليريد_إعداد_دومين_يدينتيفيرس_يكسامبل_بلاتفورم_نوافذ` | `lib_layered_config.domain.identifiers.ExamplePlatform.WINDOWS` | ثابت |
+| `ليب_ليريد_إعداد_ديبلوي_TYPE_تشيكينج` | `lib_layered_config.deploy.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_ديبلوي_افتراضي_MAX_بروفيل_طول` | `lib_layered_config.deploy.DEFAULT_MAX_PROFILE_LENGTH` | ثابت |
+| `ليب_ليريد_إعداد_ديبلوي_سيكتيون_KEY` | `lib_layered_config.deploy.SECTION_KEY` | ثابت |
+| `ليب_ليريد_إعداد_ديبلوي_وفيريد_ساورك` | `lib_layered_config.deploy.OVERRIDE_SOURCE` | ثابت |
+| `ليب_ليريد_إعداد_ريداكتيد_بلاسيهولدير` | `lib_layered_config.REDACTED_PLACEHOLDER` | ثابت |
+| `ليب_ليريد_إعداد_كلي_TYPE_تشيكينج` | `lib_layered_config.cli.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كلي_اقرأ_TYPE_تشيكينج` | `lib_layered_config.cli.read.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كلي_تراسيباك_سوماري` | `lib_layered_config.cli.TRACEBACK_SUMMARY` | ثابت |
+| `ليب_ليريد_إعداد_كلي_تراسيباك_فيربوس` | `lib_layered_config.cli.TRACEBACK_VERBOSE` | ثابت |
+| `ليب_ليريد_إعداد_كلي_ديبلوي_TYPE_تشيكينج` | `lib_layered_config.cli.deploy.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كلي_ستدير_وارنينجس_TYPE_تشيكينج` | `lib_layered_config.cli.stderr_warnings.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كلي_كومون_TYPE_تشيكينج` | `lib_layered_config.cli.common.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كلي_كومون_افتراضي_JSON_يندينت` | `lib_layered_config.cli.common.DEFAULT_JSON_INDENT` | ثابت |
+| `ليب_ليريد_إعداد_كلي_كونستانتس_افتراضي_JSON_يندينت` | `lib_layered_config.cli.constants.DEFAULT_JSON_INDENT` | ثابت |
+| `ليب_ليريد_إعداد_كلي_كونستانتس_تراسيباك_سوماري` | `lib_layered_config.cli.constants.TRACEBACK_SUMMARY` | ثابت |
+| `ليب_ليريد_إعداد_كلي_كونستانتس_تراسيباك_فيربوس` | `lib_layered_config.cli.constants.TRACEBACK_VERBOSE` | ثابت |
+| `ليب_ليريد_إعداد_كلي_ينفيلوب_TYPE_تشيكينج` | `lib_layered_config.cli.envelope.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كور_TYPE_تشيكينج` | `lib_layered_config.core.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_كور_افتراضي_MAX_بروفيل_طول` | `lib_layered_config.core.DEFAULT_MAX_PROFILE_LENGTH` | ثابت |
+| `ليب_ليريد_إعداد_وبسيرفابيليتي_TYPE_تشيكينج` | `lib_layered_config.observability.TYPE_CHECKING` | ثابت |
+| `ليب_ليريد_إعداد_وفيريد_LAYER` | `lib_layered_config.OVERRIDE_LAYER` | ثابت |

@@ -1,0 +1,20 @@
+{
+  "name": "lib_layered_config",
+  "package": "lib_layered_config",
+  "version": "1.0.0",
+  "title": "مكتبة lib_layered_config — مكتبة lib_layered_config للغة APL للغة APL",
+  "description": "مكتبة lib_layered_config للغة APL. كلمات عربية للغة APL تلف حزمة lib_layered_config.",
+  "entry": "lib_layered_config_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lib_layered_config"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lib_layered_config"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lib_layered_config"
+}
