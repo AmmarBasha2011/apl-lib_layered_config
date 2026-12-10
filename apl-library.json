@@ -3,7 +3,7 @@
  "package": "lib_layered_config",
  "version": "1.0.0",
  "title": "مكتبة lib_layered_config للغة APL",
- "description": "مكتبة lib_layered_config للغة APL. كلمات عربية للغة APL تلف حزمة lib_layered_config.",
+ "description": "تحميل إعدادات طبقية عبر المنصات بأسماء عربية: ملفات .env وصيغ الإخراج.",
  "entry": "lib_layered_config_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
